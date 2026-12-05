@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info/sitemap.xml
+Sitemap: https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info/sitemap.xml

@@ -1,10 +1,10 @@
 # Anytime Fitness Vilanova i la Geltrú, gimnasio 24 horas
 
-> Botiga a Carrer de Menéndez y Pelayo, 13, Vilanova i la Geltrú. Anytime Fitness Vilanova i la Geltrú, gimnasio 24 horas, amb atenció directa i telèfon de contacte.
+> Botiga a Carrer de Menéndez y Pelayo, 13, , Vilanova i la Geltrú. Anytime Fitness Vilanova i la Geltrú, gimnasio 24 horas, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-Anytime Fitness Vilanova i la Geltrú, gimnasio 24 horas és botiga a Carrer de Menéndez y Pelayo, 13, a Vilanova i la Geltrú.
+Anytime Fitness Vilanova i la Geltrú, gimnasio 24 horas és botiga a Carrer de Menéndez y Pelayo, 13, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -49,11 +49,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info/) — default
-- [Español](https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info/es/)
-- [English](https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info/en/)
+- [Català](https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info/) — default
+- [Español](https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info/es/)
+- [English](https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info
-- Sitemap: https://anytimefitnessvilanovailageltrugimnasio24horas.vilanovailageltru.info/sitemap.xml
+- Home: https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info
+- Sitemap: https://anytime-fitness-vilanova-i-la-geltru-gimnasio-24-horas.vilanovailageltru.info/sitemap.xml
